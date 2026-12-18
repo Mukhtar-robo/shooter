@@ -26,15 +26,14 @@
 
 
 
-<img width="1710" height="1107" alt="Screenshot 2026-12-18 at 07 57 09" src="https://github.com/user-attachments/assets/a6210bee-37bd-4ddd-8b86-8c3e921a5e08" />
-
+<img width="1710" height="1107" alt="Screenshot 2026-12-18 at 07 56 51" src="https://github.com/user-attachments/assets/05db6189-85f2-44f4-a532-1959ea2e27d6" />
 
 *The player aiming at slow- and fast-moving enemies in the first level.*
 
 
 
-<img width="1710" height="1107" alt="Screenshot 2026-12-18 at 07 56 51" src="https://github.com/user-attachments/assets/05db6189-85f2-44f4-a532-1959ea2e27d6" />
 
+<img width="1710" height="1107" alt="Screenshot 2026-12-18 at 07 57 09" src="https://github.com/user-attachments/assets/a6210bee-37bd-4ddd-8b86-8c3e921a5e08" />
 
 *A higher-difficulty level with a larger crowd of enemies moving at mixed speeds.*
 
